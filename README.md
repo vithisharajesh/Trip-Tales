@@ -33,7 +33,7 @@ TripTales/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   https://github.com/vithisharajesh/Trip-Tales.git
    ```
 
 2. Open the project folder.
