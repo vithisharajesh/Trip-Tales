@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triptales | Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Trip<span>tales.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#packages" class="nav-btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">DISCOVER THE BEAUTY OF THE WORLD</p>
+
+            <h1>Explore The World,<br>
+                One Journey At A Time.</h1>
+
+            <p class="description">
+                Travel beyond boundaries and discover beautiful places.
+                Create unforgettable memories with every journey.
+            </p>
+
+            <a href="#destinations" class="main-btn">Explore Destinations →</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="search-box">
+            <div>
+                <label>Where to?</label>
+                <input type="text" placeholder="Enter destination">
+            </div>
+
+            <div>
+                <label>Travel Date</label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label>Guests</label>
+                <select>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4+ People</option>
+                </select>
+            </div>
+
+            <button onclick="alert('Thank you! Your search is ready.')">
+                Search Trip
+            </button>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="section-heading">
+            <p>TOP DESTINATIONS</p>
+            <h2>Popular Places To Explore</h2>
+            <span>Discover the world's most beautiful destinations.</span>
+        </div>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600" alt="Bali">
+                <div class="card-info">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Experience tropical paradise and beautiful beaches.</p>
+                    <a href="#packages">Explore More →</a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+                <div class="card-info">
+                    <h3>Paris, France</h3>
+                    <p>Discover romance, culture and iconic landmarks.</p>
+                    <a href="#packages">Explore More →</a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600" alt="Switzerland">
+                <div class="card-info">
+                    <h3>Switzerland</h3>
+                    <p>Enjoy stunning mountains and peaceful landscapes.</p>
+                    <a href="#packages">Explore More →</a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600" alt="Maldives">
+                <div class="card-info">
+                    <h3>Maldives</h3>
+                    <p>Relax on crystal-clear waters and white beaches.</p>
+                    <a href="#packages">Explore More →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+        <div class="section-heading">
+            <p>BEST TRAVEL DEALS</p>
+            <h2>Choose Your Perfect Package</h2>
+        </div>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <h3>Beach Escape</h3>
+                
+                <h2>₹15,999</h2>
+                <p>3 Days / 2 Nights</p>
+                <ul>
+                    <li>Hotel Accommodation</li>
+                    <li>Breakfast Included</li>
+                    <li>Beach Activities</li>
+                </ul>
+                <a href="#contact">Book Package</a>
+            </div>
+
+            <div class="package-card featured">
+                <h3>Adventure Trip</h3>
+                <h2>₹24,999</h2>
+                <p>5 Days / 4 Nights</p>
+                <ul>
+                    <li>Premium Hotel Stay</li>
+                    <li>Adventure Activities</li>
+                    <li>Guided Tours</li>
+                </ul>
+                <a href="#contact">Book Package</a>
+            </div>
+
+            <div class="package-card">
+                <h3>Luxury Holiday</h3>
+                <h2>₹39,999</h2>
+                <p>7 Days / 6 Nights</p>
+                <ul>
+                    <li>Luxury Accommodation</li>
+                    <li>Private Transfers</li>
+                    <li>Special Experiences</li>
+                </ul>
+                <a href="#contact">Book Package</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800" alt="Beautiful travel destination">
+        </div>
+
+        <div class="about-content">
+            <p>ABOUT WANDERWORLD</p>
+            <h2>Travel More, Worry Less!</h2>
+            <p>
+                At WanderWorld, we believe every journey tells a story.
+                We help travellers explore amazing destinations,
+                enjoy comfortable stays and create beautiful memories.
+            </p>
+            <a href="#contact" class="main-btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <p>START YOUR JOURNEY</p>
+        <h2>Your Next Adventure Awaits!</h2>
+        <p>Let's plan your dream vacation together.</p>
+        <a href="mailto:hello@wanderworld.com" class="main-btn">Contact Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Wander<span>World.</span></h2>
+        <p>Explore the world. Experience life. Create memories.</p>
+        <p class="copyright">© 2026 WanderWorld. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
